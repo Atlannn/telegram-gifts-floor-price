@@ -357,8 +357,8 @@
    "date": "2026-12-16",
    "floor_gram": 28.0,
    "floor_fixed_gram": null,
-   "floor_usd": 19.64,
-   "floor_eur": 18.26,
+   "floor_usd": 19.6,
+   "floor_eur": 18.28,
    "lots_seen": 60,
    "auctions_seen": 60
   }

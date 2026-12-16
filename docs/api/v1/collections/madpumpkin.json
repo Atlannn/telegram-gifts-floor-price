@@ -348,10 +348,10 @@
    "date": "2026-12-16",
    "floor_gram": 20.0,
    "floor_fixed_gram": 20.0,
-   "floor_usd": 14.03,
-   "floor_eur": 13.04,
+   "floor_usd": 14.0,
+   "floor_eur": 13.06,
    "lots_seen": 60,
-   "auctions_seen": 9
+   "auctions_seen": 8
   }
  ]
 }

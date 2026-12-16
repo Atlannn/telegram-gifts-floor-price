@@ -357,10 +357,10 @@
    "date": "2026-12-16",
    "floor_gram": 24.0,
    "floor_fixed_gram": 24.0,
-   "floor_usd": 16.84,
-   "floor_eur": 15.65,
+   "floor_usd": 16.8,
+   "floor_eur": 15.67,
    "lots_seen": 60,
-   "auctions_seen": 5
+   "auctions_seen": 6
   }
  ]
 }
