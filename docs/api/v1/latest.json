@@ -1,1011 +1,1011 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "unit": "GRAM",
  "source": "fragment.com",
  "rate": {
-  "usd": 0.7574,
-  "eur": 0.7076
+  "usd": 0.7393,
+  "eur": 0.6899
  },
  "floors": {
   "algorithmcup": {
    "floor_gram": 3000.0,
    "floor_fixed_gram": 3000.0,
-   "floor_usd": 2272.2,
-   "floor_eur": 2122.8,
+   "floor_usd": 2217.9,
+   "floor_eur": 2069.7,
    "lots_seen": 16,
    "auctions_seen": 0
   },
   "artisanbrick": {
    "floor_gram": 140.0,
    "floor_fixed_gram": 140.0,
-   "floor_usd": 106.04,
-   "floor_eur": 99.06,
+   "floor_usd": 103.5,
+   "floor_eur": 96.59,
    "lots_seen": 60,
-   "auctions_seen": 0
+   "auctions_seen": 1
   },
   "astralshard": {
    "floor_gram": 198.0,
    "floor_fixed_gram": 198.0,
-   "floor_usd": 149.97,
-   "floor_eur": 140.1,
+   "floor_usd": 146.38,
+   "floor_eur": 136.6,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "bdaycandle": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 7
   },
   "berrybox": {
    "floor_gram": 15.0,
    "floor_fixed_gram": null,
-   "floor_usd": 11.36,
-   "floor_eur": 10.61,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "bigyear": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 5
   },
   "blingbinky": {
    "floor_gram": 40.0,
    "floor_fixed_gram": 40.0,
-   "floor_usd": 30.3,
-   "floor_eur": 28.3,
+   "floor_usd": 29.57,
+   "floor_eur": 27.6,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 5
   },
   "bondedring": {
    "floor_gram": 63.0,
    "floor_fixed_gram": 63.0,
-   "floor_usd": 47.72,
-   "floor_eur": 44.58,
+   "floor_usd": 46.58,
+   "floor_eur": 43.46,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "bowtie": {
    "floor_gram": 11.0,
    "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
    "auctions_seen": 4
   },
   "bunnymuffin": {
    "floor_gram": 16.0,
    "floor_fixed_gram": 16.0,
-   "floor_usd": 12.12,
-   "floor_eur": 11.32,
+   "floor_usd": 11.83,
+   "floor_eur": 11.04,
    "lots_seen": 60,
-   "auctions_seen": 1
+   "auctions_seen": 2
   },
   "candycane": {
-   "floor_gram": 9.0,
-   "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_gram": 8.0,
+   "floor_fixed_gram": 8.0,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
    "auctions_seen": 9
   },
   "chillflame": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 17
+   "auctions_seen": 18
   },
   "cloverpin": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 50
+   "auctions_seen": 52
   },
   "cookieheart": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "crystalball": {
-   "floor_gram": 24.0,
+   "floor_gram": 23.0,
    "floor_fixed_gram": 24.0,
-   "floor_usd": 18.18,
-   "floor_eur": 16.98,
+   "floor_usd": 17.0,
+   "floor_eur": 15.87,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 9
   },
   "cupidcharm": {
    "floor_gram": 36.0,
    "floor_fixed_gram": 36.0,
-   "floor_usd": 27.27,
-   "floor_eur": 25.47,
+   "floor_usd": 26.61,
+   "floor_eur": 24.84,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "deskcalendar": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 3
+   "auctions_seen": 2
   },
   "diamondring": {
-   "floor_gram": 60.0,
-   "floor_fixed_gram": 65.0,
-   "floor_usd": 45.44,
-   "floor_eur": 42.46,
+   "floor_gram": 59.0,
+   "floor_fixed_gram": 59.0,
+   "floor_usd": 43.62,
+   "floor_eur": 40.7,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 7
   },
   "durovscap": {
-   "floor_gram": 590.0,
+   "floor_gram": 644.0,
    "floor_fixed_gram": null,
-   "floor_usd": 446.87,
-   "floor_eur": 417.48,
+   "floor_usd": 476.11,
+   "floor_eur": 444.3,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "durovsglasses": {
    "floor_gram": 300.0,
    "floor_fixed_gram": 300.0,
-   "floor_usd": 227.22,
-   "floor_eur": 212.28,
+   "floor_usd": 221.79,
+   "floor_eur": 206.97,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "easteregg": {
-   "floor_gram": 9.0,
-   "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_gram": 8.0,
+   "floor_fixed_gram": 8.0,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 12
+   "auctions_seen": 11
   },
   "electricskull": {
    "floor_gram": 49.0,
    "floor_fixed_gram": 49.0,
-   "floor_usd": 37.11,
-   "floor_eur": 34.67,
+   "floor_usd": 36.23,
+   "floor_eur": 33.81,
    "lots_seen": 60,
    "auctions_seen": 15
   },
   "eternalcandle": {
-   "floor_gram": 11.0,
-   "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_gram": 12.0,
+   "floor_fixed_gram": 12.0,
+   "floor_usd": 8.87,
+   "floor_eur": 8.28,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 1
   },
   "eternalrose": {
-   "floor_gram": 55.0,
+   "floor_gram": 60.0,
    "floor_fixed_gram": null,
-   "floor_usd": 41.66,
-   "floor_eur": 38.92,
+   "floor_usd": 44.36,
+   "floor_eur": 41.39,
    "lots_seen": 45,
    "auctions_seen": 45
   },
   "evileye": {
    "floor_gram": 15.0,
    "floor_fixed_gram": null,
-   "floor_usd": 11.36,
-   "floor_eur": 10.61,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "faithamulet": {
-   "floor_gram": 11.0,
-   "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_gram": 10.0,
+   "floor_fixed_gram": 10.0,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 37
+   "auctions_seen": 40
   },
   "finepen": {
    "floor_gram": 14.0,
    "floor_fixed_gram": 14.0,
-   "floor_usd": 10.6,
-   "floor_eur": 9.91,
+   "floor_usd": 10.35,
+   "floor_eur": 9.66,
    "lots_seen": 60,
-   "auctions_seen": 0
+   "auctions_seen": 1
   },
   "flyingbroom": {
    "floor_gram": 19.0,
    "floor_fixed_gram": 19.0,
-   "floor_usd": 14.39,
-   "floor_eur": 13.44,
+   "floor_usd": 14.05,
+   "floor_eur": 13.11,
    "lots_seen": 60,
-   "auctions_seen": 7
+   "auctions_seen": 5
   },
   "freshsocks": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 9
   },
   "gemsignet": {
    "floor_gram": 104.0,
    "floor_fixed_gram": 104.0,
-   "floor_usd": 78.77,
-   "floor_eur": 73.59,
+   "floor_usd": 76.89,
+   "floor_eur": 71.75,
    "lots_seen": 60,
    "auctions_seen": 5
   },
   "genielamp": {
    "floor_gram": 58.0,
    "floor_fixed_gram": 58.0,
-   "floor_usd": 43.93,
-   "floor_eur": 41.04,
+   "floor_usd": 42.88,
+   "floor_eur": 40.01,
    "lots_seen": 60,
    "auctions_seen": 7
   },
   "gingercookie": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 13
   },
   "hangingstar": {
    "floor_gram": 15.0,
    "floor_fixed_gram": 15.0,
-   "floor_usd": 11.36,
-   "floor_eur": 10.61,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "happybrownie": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 3
   },
   "heartlocket": {
    "floor_gram": 1778.0,
    "floor_fixed_gram": 1778.0,
-   "floor_usd": 1346.66,
-   "floor_eur": 1258.11,
-   "lots_seen": 36,
+   "floor_usd": 1314.48,
+   "floor_eur": 1226.64,
+   "lots_seen": 33,
    "auctions_seen": 0
   },
   "heroichelmet": {
-   "floor_gram": 260.0,
-   "floor_fixed_gram": 260.0,
-   "floor_usd": 196.92,
-   "floor_eur": 183.98,
+   "floor_gram": 250.0,
+   "floor_fixed_gram": 250.0,
+   "floor_usd": 184.82,
+   "floor_eur": 172.47,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "hexpot": {
-   "floor_gram": 10.0,
+   "floor_gram": 9.0,
    "floor_fixed_gram": null,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "hoarsehorse": {
    "floor_gram": 190.0,
    "floor_fixed_gram": 190.0,
-   "floor_usd": 143.91,
-   "floor_eur": 134.44,
+   "floor_usd": 140.47,
+   "floor_eur": 131.08,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "holidaydrink": {
-   "floor_gram": 9.0,
-   "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_gram": 10.0,
+   "floor_fixed_gram": 10.0,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "homemadecake": {
    "floor_gram": 9.0,
    "floor_fixed_gram": null,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "hypnolollipop": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 14
+   "auctions_seen": 15
   },
   "icecream": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 9
+   "auctions_seen": 11
   },
   "inputkey": {
-   "floor_gram": 12.0,
-   "floor_fixed_gram": 12.0,
-   "floor_usd": 9.09,
-   "floor_eur": 8.49,
+   "floor_gram": 11.0,
+   "floor_fixed_gram": 11.0,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
-   "auctions_seen": 7
+   "auctions_seen": 8
   },
   "instantramen": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 33
+   "auctions_seen": 32
   },
   "intelligencecup": {
    "floor_gram": 1700.0,
    "floor_fixed_gram": 1700.0,
-   "floor_usd": 1287.58,
-   "floor_eur": 1202.92,
+   "floor_usd": 1256.81,
+   "floor_eur": 1172.83,
    "lots_seen": 8,
    "auctions_seen": 0
   },
   "iongem": {
-   "floor_gram": 135.0,
+   "floor_gram": 129.0,
    "floor_fixed_gram": 145.0,
-   "floor_usd": 102.25,
-   "floor_eur": 95.53,
+   "floor_usd": 95.37,
+   "floor_eur": 89.0,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "ionicdryer": {
    "floor_gram": 25.0,
    "floor_fixed_gram": 25.0,
-   "floor_usd": 18.93,
-   "floor_eur": 17.69,
+   "floor_usd": 18.48,
+   "floor_eur": 17.25,
    "lots_seen": 60,
-   "auctions_seen": 2
+   "auctions_seen": 4
   },
   "jackinthebox": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 3
+   "auctions_seen": 4
   },
   "jellybunny": {
    "floor_gram": 16.0,
    "floor_fixed_gram": null,
-   "floor_usd": 12.12,
-   "floor_eur": 11.32,
+   "floor_usd": 11.83,
+   "floor_eur": 11.04,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "jesterhat": {
-   "floor_gram": 8.0,
-   "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_gram": 9.0,
+   "floor_fixed_gram": 9.0,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 12
   },
   "jinglebells": {
    "floor_gram": 15.0,
    "floor_fixed_gram": 15.0,
-   "floor_usd": 11.36,
-   "floor_eur": 10.61,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 5
   },
   "jollychimp": {
    "floor_gram": 13.0,
    "floor_fixed_gram": 14.0,
-   "floor_usd": 9.85,
-   "floor_eur": 9.2,
+   "floor_usd": 9.61,
+   "floor_eur": 8.97,
    "lots_seen": 60,
-   "auctions_seen": 15
+   "auctions_seen": 14
   },
   "joyfulbundle": {
    "floor_gram": 15.0,
    "floor_fixed_gram": 15.0,
-   "floor_usd": 11.36,
-   "floor_eur": 10.61,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 7
   },
   "khabibspapakha": {
    "floor_gram": 45.0,
    "floor_fixed_gram": 45.0,
-   "floor_usd": 34.08,
-   "floor_eur": 31.84,
+   "floor_usd": 33.27,
+   "floor_eur": 31.05,
    "lots_seen": 60,
-   "auctions_seen": 3
+   "auctions_seen": 2
   },
   "kissedfrog": {
    "floor_gram": 98.0,
    "floor_fixed_gram": null,
-   "floor_usd": 74.23,
-   "floor_eur": 69.34,
+   "floor_usd": 72.45,
+   "floor_eur": 67.61,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "libertyfigure": {
    "floor_gram": 11.0,
    "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
    "auctions_seen": 8
   },
   "lightsword": {
    "floor_gram": 12.0,
    "floor_fixed_gram": 12.0,
-   "floor_usd": 9.09,
-   "floor_eur": 8.49,
+   "floor_usd": 8.87,
+   "floor_eur": 8.28,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 10
   },
   "lolpop": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 31
+   "auctions_seen": 29
   },
   "lootbag": {
    "floor_gram": 198.0,
    "floor_fixed_gram": 198.0,
-   "floor_usd": 149.97,
-   "floor_eur": 140.1,
+   "floor_usd": 146.38,
+   "floor_eur": 136.6,
    "lots_seen": 60,
    "auctions_seen": 3
   },
   "lovecandle": {
    "floor_gram": 19.0,
    "floor_fixed_gram": 19.0,
-   "floor_usd": 14.39,
-   "floor_eur": 13.44,
+   "floor_usd": 14.05,
+   "floor_eur": 13.11,
    "lots_seen": 60,
-   "auctions_seen": 2
+   "auctions_seen": 3
   },
   "lovepotion": {
-   "floor_gram": 28.0,
+   "floor_gram": 27.0,
    "floor_fixed_gram": 30.0,
-   "floor_usd": 21.21,
-   "floor_eur": 19.81,
+   "floor_usd": 19.96,
+   "floor_eur": 18.63,
    "lots_seen": 60,
    "auctions_seen": 5
   },
   "lowrider": {
    "floor_gram": 111.0,
    "floor_fixed_gram": 111.0,
-   "floor_usd": 84.07,
-   "floor_eur": 78.54,
+   "floor_usd": 82.06,
+   "floor_eur": 76.58,
    "lots_seen": 60,
    "auctions_seen": 12
   },
   "luckylocket": {
    "floor_gram": 20.0,
    "floor_fixed_gram": 20.0,
-   "floor_usd": 15.15,
-   "floor_eur": 14.15,
+   "floor_usd": 14.79,
+   "floor_eur": 13.8,
    "lots_seen": 60,
    "auctions_seen": 5
   },
   "lunarsnake": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
    "auctions_seen": 5
   },
   "lushbouquet": {
-   "floor_gram": 13.0,
+   "floor_gram": 12.0,
    "floor_fixed_gram": 13.0,
-   "floor_usd": 9.85,
-   "floor_eur": 9.2,
+   "floor_usd": 8.87,
+   "floor_eur": 8.28,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 10
   },
   "madpumpkin": {
    "floor_gram": 20.0,
    "floor_fixed_gram": 20.0,
-   "floor_usd": 15.15,
-   "floor_eur": 14.15,
+   "floor_usd": 14.79,
+   "floor_eur": 13.8,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 9
   },
   "magicpotion": {
    "floor_gram": 90.0,
    "floor_fixed_gram": null,
-   "floor_usd": 68.17,
-   "floor_eur": 63.68,
+   "floor_usd": 66.54,
+   "floor_eur": 62.09,
    "lots_seen": 44,
    "auctions_seen": 44
   },
   "mightyarm": {
-   "floor_gram": 189.0,
-   "floor_fixed_gram": 189.0,
-   "floor_usd": 143.15,
-   "floor_eur": 133.74,
+   "floor_gram": 185.0,
+   "floor_fixed_gram": 185.0,
+   "floor_usd": 136.77,
+   "floor_eur": 127.63,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "minioscar": {
    "floor_gram": 122.0,
    "floor_fixed_gram": 122.0,
-   "floor_usd": 92.4,
-   "floor_eur": 86.33,
+   "floor_usd": 90.19,
+   "floor_eur": 84.17,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "miragelamp": {
-   "floor_gram": 9.0,
-   "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_gram": 8.0,
+   "floor_fixed_gram": 8.0,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 1
   },
   "moneypot": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 41
+   "auctions_seen": 42
   },
   "moodpack": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 8
+   "auctions_seen": 13
   },
   "moonpendant": {
    "floor_gram": 12.0,
    "floor_fixed_gram": 12.0,
-   "floor_usd": 9.09,
-   "floor_eur": 8.49,
+   "floor_usd": 8.87,
+   "floor_eur": 8.28,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 7
   },
   "moussecake": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 31
+   "auctions_seen": 32
   },
   "mythmask": {
-   "floor_gram": 14.0,
-   "floor_fixed_gram": 14.0,
-   "floor_usd": 10.6,
-   "floor_eur": 9.91,
+   "floor_gram": 15.0,
+   "floor_fixed_gram": 15.0,
+   "floor_usd": 11.09,
+   "floor_eur": 10.35,
    "lots_seen": 60,
-   "auctions_seen": 5
+   "auctions_seen": 4
   },
   "nailbracelet": {
    "floor_gram": 190.0,
    "floor_fixed_gram": 190.0,
-   "floor_usd": 143.91,
-   "floor_eur": 134.44,
+   "floor_usd": 140.47,
+   "floor_eur": 131.08,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "nekohelmet": {
-   "floor_gram": 65.0,
-   "floor_fixed_gram": 65.0,
-   "floor_usd": 49.23,
-   "floor_eur": 45.99,
+   "floor_gram": 60.0,
+   "floor_fixed_gram": 60.0,
+   "floor_usd": 44.36,
+   "floor_eur": 41.39,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "partysparkler": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 0
+   "auctions_seen": 4
   },
   "perfumebottle": {
    "floor_gram": 107.0,
    "floor_fixed_gram": null,
-   "floor_usd": 81.04,
-   "floor_eur": 75.71,
-   "lots_seen": 36,
-   "auctions_seen": 36
+   "floor_usd": 79.11,
+   "floor_eur": 73.82,
+   "lots_seen": 37,
+   "auctions_seen": 37
   },
   "petsnake": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 4
   },
   "plushpepe": {
    "floor_gram": 9999.0,
    "floor_fixed_gram": null,
-   "floor_usd": 7573.24,
-   "floor_eur": 7075.29,
-   "lots_seen": 55,
-   "auctions_seen": 55
+   "floor_usd": 7392.26,
+   "floor_eur": 6898.31,
+   "lots_seen": 56,
+   "auctions_seen": 56
   },
   "poolfloat": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 5
+   "auctions_seen": 7
   },
   "preciouspeach": {
-   "floor_gram": 388.0,
+   "floor_gram": 400.0,
    "floor_fixed_gram": null,
-   "floor_usd": 293.87,
-   "floor_eur": 274.55,
-   "lots_seen": 36,
-   "auctions_seen": 36
+   "floor_usd": 295.72,
+   "floor_eur": 275.96,
+   "lots_seen": 39,
+   "auctions_seen": 39
   },
   "prettyposy": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
    "auctions_seen": 39
   },
   "rarebird": {
    "floor_gram": 44.0,
    "floor_fixed_gram": 44.0,
-   "floor_usd": 33.33,
-   "floor_eur": 31.13,
+   "floor_usd": 32.53,
+   "floor_eur": 30.36,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "recordplayer": {
    "floor_gram": 22.0,
-   "floor_fixed_gram": 23.0,
-   "floor_usd": 16.66,
-   "floor_eur": 15.57,
+   "floor_fixed_gram": 22.0,
+   "floor_usd": 16.26,
+   "floor_eur": 15.18,
    "lots_seen": 60,
    "auctions_seen": 4
   },
   "resistancedog": {
-   "floor_gram": 609.0,
-   "floor_fixed_gram": 609.0,
-   "floor_usd": 461.26,
-   "floor_eur": 430.93,
+   "floor_gram": 620.0,
+   "floor_fixed_gram": 620.0,
+   "floor_usd": 458.37,
+   "floor_eur": 427.74,
    "lots_seen": 60,
    "auctions_seen": 4
   },
   "restlessjar": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 7
+   "auctions_seen": 8
   },
   "sakuraflower": {
    "floor_gram": 16.0,
    "floor_fixed_gram": 16.0,
-   "floor_usd": 12.12,
-   "floor_eur": 11.32,
+   "floor_usd": 11.83,
+   "floor_eur": 11.04,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 3
   },
   "santahat": {
    "floor_gram": 12.0,
    "floor_fixed_gram": null,
-   "floor_usd": 9.09,
-   "floor_eur": 8.49,
+   "floor_usd": 8.87,
+   "floor_eur": 8.28,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "scaredcat": {
-   "floor_gram": 359.0,
+   "floor_gram": 337.0,
    "floor_fixed_gram": null,
-   "floor_usd": 271.91,
-   "floor_eur": 254.03,
+   "floor_usd": 249.14,
+   "floor_eur": 232.5,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "sharptongue": {
    "floor_gram": 88.0,
    "floor_fixed_gram": null,
-   "floor_usd": 66.65,
-   "floor_eur": 62.27,
-   "lots_seen": 47,
-   "auctions_seen": 47
+   "floor_usd": 65.06,
+   "floor_eur": 60.71,
+   "lots_seen": 44,
+   "auctions_seen": 44
   },
   "signetring": {
    "floor_gram": 60.0,
    "floor_fixed_gram": null,
-   "floor_usd": 45.44,
-   "floor_eur": 42.46,
+   "floor_usd": 44.36,
+   "floor_eur": 41.39,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "skullflower": {
    "floor_gram": 19.0,
    "floor_fixed_gram": null,
-   "floor_usd": 14.39,
-   "floor_eur": 13.44,
+   "floor_usd": 14.05,
+   "floor_eur": 13.11,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "skystilettos": {
    "floor_gram": 39.0,
-   "floor_fixed_gram": 40.0,
-   "floor_usd": 29.54,
-   "floor_eur": 27.6,
+   "floor_fixed_gram": 39.0,
+   "floor_usd": 28.83,
+   "floor_eur": 26.91,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "sleighbell": {
    "floor_gram": 18.0,
    "floor_fixed_gram": 18.0,
-   "floor_usd": 13.63,
-   "floor_eur": 12.74,
+   "floor_usd": 13.31,
+   "floor_eur": 12.42,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "snakebox": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
    "auctions_seen": 7
   },
   "snoopcigar": {
-   "floor_gram": 26.0,
-   "floor_fixed_gram": 27.0,
-   "floor_usd": 19.69,
-   "floor_eur": 18.4,
+   "floor_gram": 25.0,
+   "floor_fixed_gram": 25.0,
+   "floor_usd": 18.48,
+   "floor_eur": 17.25,
    "lots_seen": 60,
-   "auctions_seen": 7
+   "auctions_seen": 10
   },
   "snoopdogg": {
    "floor_gram": 11.0,
    "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
-   "auctions_seen": 51
+   "auctions_seen": 54
   },
   "snowglobe": {
    "floor_gram": 14.0,
-   "floor_fixed_gram": 15.0,
-   "floor_usd": 10.6,
-   "floor_eur": 9.91,
+   "floor_fixed_gram": 14.0,
+   "floor_usd": 10.35,
+   "floor_eur": 9.66,
    "lots_seen": 60,
    "auctions_seen": 3
   },
   "snowmittens": {
    "floor_gram": 13.0,
    "floor_fixed_gram": 13.0,
-   "floor_usd": 9.85,
-   "floor_eur": 9.2,
+   "floor_usd": 9.61,
+   "floor_eur": 8.97,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "spicedwine": {
    "floor_gram": 9.0,
    "floor_fixed_gram": null,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "springbasket": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "spyagaric": {
-   "floor_gram": 12.0,
+   "floor_gram": 11.0,
    "floor_fixed_gram": null,
-   "floor_usd": 9.09,
-   "floor_eur": 8.49,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "starnotepad": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 7
+   "auctions_seen": 8
   },
   "stellarrocket": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 11
+   "auctions_seen": 9
   },
   "surgeboard": {
    "floor_gram": 11.0,
    "floor_fixed_gram": 11.0,
-   "floor_usd": 8.33,
-   "floor_eur": 7.78,
+   "floor_usd": 8.13,
+   "floor_eur": 7.59,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 3
   },
   "swagbag": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 22
+   "auctions_seen": 21
   },
   "swisswatch": {
    "floor_gram": 88.0,
    "floor_fixed_gram": 88.0,
-   "floor_usd": 66.65,
-   "floor_eur": 62.27,
+   "floor_usd": 65.06,
+   "floor_eur": 60.71,
    "lots_seen": 60,
    "auctions_seen": 6
   },
   "tamagadget": {
-   "floor_gram": 8.0,
-   "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_gram": 9.0,
+   "floor_fixed_gram": 9.0,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 6
+   "auctions_seen": 5
   },
   "timelessbook": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 1
+   "auctions_seen": 3
   },
   "tophat": {
    "floor_gram": 17.0,
    "floor_fixed_gram": 17.0,
-   "floor_usd": 12.88,
-   "floor_eur": 12.03,
+   "floor_usd": 12.57,
+   "floor_eur": 11.73,
    "lots_seen": 60,
-   "auctions_seen": 26
+   "auctions_seen": 27
   },
   "toybear": {
    "floor_gram": 50.0,
    "floor_fixed_gram": 50.0,
-   "floor_usd": 37.87,
-   "floor_eur": 35.38,
+   "floor_usd": 36.96,
+   "floor_eur": 34.49,
    "lots_seen": 60,
    "auctions_seen": 5
   },
   "trappedheart": {
-   "floor_gram": 30.0,
+   "floor_gram": 29.0,
    "floor_fixed_gram": null,
-   "floor_usd": 22.72,
-   "floor_eur": 21.23,
+   "floor_usd": 21.44,
+   "floor_eur": 20.01,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "ufcstrike": {
    "floor_gram": 30.0,
    "floor_fixed_gram": 30.0,
-   "floor_usd": 22.72,
-   "floor_eur": 21.23,
+   "floor_usd": 22.18,
+   "floor_eur": 20.7,
    "lots_seen": 60,
    "auctions_seen": 16
   },
   "valentinebox": {
    "floor_gram": 22.0,
    "floor_fixed_gram": 22.0,
-   "floor_usd": 16.66,
-   "floor_eur": 15.57,
+   "floor_usd": 16.26,
+   "floor_eur": 15.18,
    "lots_seen": 60,
    "auctions_seen": 1
   },
   "vicecream": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 16
+   "auctions_seen": 20
   },
   "victorymedal": {
    "floor_gram": 9.0,
    "floor_fixed_gram": 9.0,
-   "floor_usd": 6.82,
-   "floor_eur": 6.37,
+   "floor_usd": 6.65,
+   "floor_eur": 6.21,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 3
   },
   "vintagecigar": {
    "floor_gram": 70.0,
    "floor_fixed_gram": null,
-   "floor_usd": 53.02,
-   "floor_eur": 49.53,
+   "floor_usd": 51.75,
+   "floor_eur": 48.29,
    "lots_seen": 60,
    "auctions_seen": 60
   },
   "voodoodoll": {
    "floor_gram": 68.0,
    "floor_fixed_gram": 68.0,
-   "floor_usd": 51.5,
-   "floor_eur": 48.12,
+   "floor_usd": 50.27,
+   "floor_eur": 46.91,
    "lots_seen": 60,
    "auctions_seen": 0
   },
   "westsidesign": {
    "floor_gram": 180.0,
    "floor_fixed_gram": 180.0,
-   "floor_usd": 136.33,
-   "floor_eur": 127.37,
+   "floor_usd": 133.07,
+   "floor_eur": 124.18,
    "lots_seen": 60,
    "auctions_seen": 2
   },
   "whipcupcake": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 5
+   "auctions_seen": 4
   },
   "winterwreath": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 1
+   "auctions_seen": 2
   },
   "witchhat": {
    "floor_gram": 10.0,
    "floor_fixed_gram": 10.0,
-   "floor_usd": 7.57,
-   "floor_eur": 7.08,
+   "floor_usd": 7.39,
+   "floor_eur": 6.9,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 5
   },
   "xmasstocking": {
    "floor_gram": 8.0,
    "floor_fixed_gram": 8.0,
-   "floor_usd": 6.06,
-   "floor_eur": 5.66,
+   "floor_usd": 5.91,
+   "floor_eur": 5.52,
    "lots_seen": 60,
-   "auctions_seen": 4
+   "auctions_seen": 5
   }
  }
 }
