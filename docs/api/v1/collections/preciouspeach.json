@@ -424,6 +424,15 @@
    "floor_eur": 276.12,
    "lots_seen": 34,
    "auctions_seen": 34
+  },
+  {
+   "date": "2026-12-25",
+   "floor_gram": 400.0,
+   "floor_fixed_gram": null,
+   "floor_usd": 297.36,
+   "floor_eur": 277.72,
+   "lots_seen": 34,
+   "auctions_seen": 34
   }
  ]
 }
